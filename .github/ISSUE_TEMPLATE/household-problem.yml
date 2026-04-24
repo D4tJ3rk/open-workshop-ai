@@ -1,0 +1,37 @@
+name: Household problem
+description: Describe something you want to build, fix, hold, guide, protect, or organize.
+title: "[Problem]: "
+labels: ["user problem", "needs triage"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What do you want to solve?
+      description: Describe the situation in normal words.
+      placeholder: "I need a simple way to hold..."
+    validations:
+      required: true
+  - type: textarea
+    id: materials
+    attributes:
+      label: What materials do you have?
+      placeholder: "cardboard, tape, paper clips, string..."
+    validations:
+      required: true
+  - type: textarea
+    id: tools
+    attributes:
+      label: What tools do you have?
+      placeholder: "scissors, ruler, pencil, kitchen knife..."
+    validations:
+      required: true
+  - type: textarea
+    id: limits
+    attributes:
+      label: Limits or safety concerns
+      placeholder: "children nearby, no knives, near water, only temporary..."
+  - type: textarea
+    id: photos
+    attributes:
+      label: Photos, sketches, or dimensions
+      description: Add anything that makes the problem easier to understand.

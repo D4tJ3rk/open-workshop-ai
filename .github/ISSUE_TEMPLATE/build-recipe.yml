@@ -1,0 +1,46 @@
+name: Build recipe
+description: Propose a new low-tech build recipe.
+title: "[Recipe]: "
+labels: ["recipe", "needs review"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Recipe name
+      placeholder: "cardboard organizer divider"
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem does it solve?
+    validations:
+      required: true
+  - type: textarea
+    id: materials
+    attributes:
+      label: Required materials
+    validations:
+      required: true
+  - type: textarea
+    id: tools
+    attributes:
+      label: Required tools
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Build steps
+    validations:
+      required: true
+  - type: textarea
+    id: checks
+    attributes:
+      label: Safety warnings and test checklist
+    validations:
+      required: true
+  - type: textarea
+    id: limits
+    attributes:
+      label: Known limits

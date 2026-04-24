@@ -1,0 +1,28 @@
+name: Safety rule
+description: Suggest a rule, warning, or rejection condition.
+title: "[Safety]: "
+labels: ["safety", "needs review"]
+body:
+  - type: textarea
+    id: risk
+    attributes:
+      label: What risk should Open Workshop AI detect?
+      placeholder: "A user wants to use tape near hot cables..."
+    validations:
+      required: true
+  - type: textarea
+    id: trigger
+    attributes:
+      label: What words, materials, tools, or conditions should trigger it?
+    validations:
+      required: true
+  - type: textarea
+    id: response
+    attributes:
+      label: What should the system say or do?
+    validations:
+      required: true
+  - type: textarea
+    id: safer
+    attributes:
+      label: Safer alternative, if any

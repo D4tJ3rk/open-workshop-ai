@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Good first contributions
+    url: https://github.com/D4tJ3rk/open-workshop-ai/blob/main/docs/good-first-contributions.md
+    about: Start here if you want to help but do not know where to begin.

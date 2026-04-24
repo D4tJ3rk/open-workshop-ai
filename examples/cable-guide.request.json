@@ -1,0 +1,15 @@
+{
+  "title": "Temporary under-desk cable guide",
+  "problem": "I need a temporary cable guide under a desk.",
+  "materials": ["cardboard", "tape", "string", "paper clips"],
+  "tools": ["pencil", "ruler", "scissors"],
+  "dimensions": {
+    "cable_bundle_diameter_mm": 18,
+    "guide_length_mm": 180
+  },
+  "constraints": {
+    "low_load": true,
+    "temporary_build": true,
+    "no_hot_or_damaged_cables": true
+  }
+}

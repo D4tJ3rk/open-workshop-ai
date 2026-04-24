@@ -1,0 +1,17 @@
+{
+  "title": "Cardboard phone stand",
+  "problem": "I need a simple stand to hold my phone at an angle on a desk.",
+  "materials": ["cardboard", "tape"],
+  "tools": ["pencil", "ruler", "scissors", "kitchen knife", "cutting board"],
+  "dimensions": {
+    "phone_width_mm": 75,
+    "phone_height_mm": 155,
+    "desired_angle_deg": 65,
+    "cardboard_size_mm": [260, 180]
+  },
+  "constraints": {
+    "low_load": true,
+    "temporary_build": true,
+    "children_nearby": false
+  }
+}

@@ -67,6 +67,32 @@ This repository is just starting. The first useful milestone is a tiny vertical 
 4. Run basic feasibility and safety checks.
 5. Export a fabrication guide.
 
+## Try v0.1
+
+Open Workshop AI currently ships a tiny Node.js CLI prototype with no external dependencies.
+
+Requires Node.js 18 or newer.
+
+Run a built-in demo:
+
+```bash
+node src/cli.js --demo phone-stand
+node src/cli.js --demo cable-guide
+```
+
+Generate a guide from a request file:
+
+```bash
+node src/cli.js examples/phone-stand.request.json --output build/phone-stand-guide.md
+```
+
+The first recipes are intentionally low-tech:
+
+- cardboard phone stand
+- temporary under-desk cable guide
+
+They produce Markdown build guides with materials, tools, dimensions, steps, warnings, and test checklists.
+
 ## Safety
 
 Open Workshop AI should not present generated designs as certified engineering results. Critical parts, pressure vessels, vehicle components, electrical safety, lifting gear, medical devices, and other safety-relevant designs require qualified review, proper standards, and real validation.
@@ -76,3 +102,4 @@ Open Workshop AI should not present generated designs as certified engineering r
 This project is intended to grow in public. Contributions can be code, examples, machine profiles, material notes, fabrication workflows, test results, documentation, and real build feedback.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the first contribution guidelines.
+See [docs/good-first-contributions.md](docs/good-first-contributions.md) for small ways to help.
