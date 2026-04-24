@@ -35,6 +35,8 @@ The first MVP will focus on broadly useful workshop parts:
 
 Future modules can cover more specialized domains such as heat exchangers, pneumatic components, lightweight structures, repair parts, and machine-specific workflows.
 
+See [docs/mvp.md](docs/mvp.md) for the first MVP definition.
+
 ## Core Principles
 
 - Build with the tools people actually have.
