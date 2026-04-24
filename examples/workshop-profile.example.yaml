@@ -1,0 +1,27 @@
+name: basic-fdm-workshop
+machines:
+  - id: fdm-printer
+    type: fdm_3d_printer
+    build_volume_mm: [220, 220, 250]
+    nozzle_diameter_mm: 0.4
+    materials:
+      - PLA
+      - PETG
+tools:
+  - caliper
+  - cordless_drill
+  - hand_saw
+  - file
+materials:
+  - name: M3 screws
+    type: fastener
+  - name: M4 screws
+    type: fastener
+  - name: PLA filament
+    type: filament
+  - name: PETG filament
+    type: filament
+limits:
+  safety_critical_parts: false
+  max_print_time_hours: 8
+  preferred_units: mm
