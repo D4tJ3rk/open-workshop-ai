@@ -4,10 +4,13 @@ Modules are domain-specific building blocks.
 
 Early candidate modules:
 
-- `adapter`
-- `bracket`
-- `enclosure`
-- `fixture`
+- `cardboard-stand`
+- `cable-guide`
+- `spacer-wedge`
+- `organizer-divider`
+- `protective-pad`
+- `simple-template`
+- later: `adapter`, `bracket`, `enclosure`, `fixture`
 
 Each module should eventually include:
 

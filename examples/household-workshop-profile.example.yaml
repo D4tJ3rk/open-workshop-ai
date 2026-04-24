@@ -1,0 +1,37 @@
+name: basic-household
+materials:
+  - name: paper
+    type: sheet
+  - name: cardboard
+    type: sheet
+  - name: packaging board
+    type: sheet
+  - name: tape
+    type: adhesive
+  - name: glue
+    type: adhesive
+  - name: string
+    type: cord
+  - name: rubber bands
+    type: elastic
+tools:
+  - pencil
+  - ruler
+  - scissors
+  - kitchen_knife
+  - cutting_board
+optional_tools:
+  - screwdriver
+  - pliers
+  - hammer
+  - stapler
+skills:
+  - measure_with_ruler
+  - cut_paper
+  - cut_cardboard
+  - fold_cardboard
+limits:
+  avoid_power_tools: true
+  avoid_hot_tools: true
+  avoid_safety_critical_parts: true
+  preferred_units: mm

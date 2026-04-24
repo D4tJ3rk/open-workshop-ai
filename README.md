@@ -2,7 +2,7 @@
 
 Open Workshop AI is an open human-AI workbench for designing, checking, and making useful things with the tools people actually have.
 
-The project starts from a simple idea: a person describes what they need, the system asks what tools, machines, materials, and constraints are available, then human and AI iterate toward a buildable result.
+The project starts from a simple idea: a person describes what they need, the system asks what tools, materials, skills, and constraints are available, then human and AI iterate toward a buildable result.
 
 ## Vision
 
@@ -13,7 +13,7 @@ available tools + materials
 -> problem / need
 -> requirements
 -> design options
--> generated geometry or instructions
+-> generated instructions, templates, or geometry
 -> checks and simulation where possible
 -> human review and tweaks
 -> fabrication guide
@@ -24,16 +24,17 @@ The goal is not blind full automation. The goal is a practical collaboration loo
 
 ## Early Scope
 
-The first MVP will focus on broadly useful workshop parts:
+The first MVP will focus on broadly useful household builds that do not require special machines:
 
-- adapters
-- brackets
-- simple enclosures
-- mounts
-- fixtures
-- small printable utility parts
+- cardboard stands
+- cable guides
+- spacers and wedges
+- organizers
+- protective pads
+- simple templates
+- temporary holders and fixtures
 
-Future modules can cover more specialized domains such as heat exchangers, pneumatic components, lightweight structures, repair parts, and machine-specific workflows.
+Future modules can cover more specialized domains such as 3D-printed parts, heat exchangers, pneumatic components, lightweight structures, repair parts, and machine-specific workflows.
 
 See [docs/mvp.md](docs/mvp.md) for the first MVP definition.
 
@@ -48,10 +49,10 @@ See [docs/mvp.md](docs/mvp.md) for the first MVP definition.
 
 ## Planned Building Blocks
 
-- Workshop profile: machines, tools, materials, skills, measuring equipment.
+- Workshop profile: household tools, machines, materials, skills, measuring equipment.
 - Requirement intake: chat-driven clarification of what needs to be built.
 - Design modules: small domain-specific generators and templates.
-- Geometry backends: CAD, mesh, implicit geometry, and later PicoGK where it fits.
+- Output backends: text instructions, 2D templates, CAD, mesh, implicit geometry, and later PicoGK where it fits.
 - Check pipeline: manufacturability checks, simple rules, and simulations where useful.
 - Parameter panel: sliders and fields for human tweaking.
 - Build guide: bill of materials, tools, steps, warnings, and test plan.
@@ -62,8 +63,8 @@ This repository is just starting. The first useful milestone is a tiny vertical 
 
 1. Define a workshop profile.
 2. Describe a simple part.
-3. Generate a parametric design.
-4. Run basic manufacturability checks.
+3. Generate a practical build plan.
+4. Run basic feasibility and safety checks.
 5. Export a fabrication guide.
 
 ## Safety
